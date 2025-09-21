@@ -1,0 +1,5 @@
+{
+  "name": "MP3 書き起こしツール",
+  "description": "MP3オーディオファイルをアップロードして、Gemini AIを使用してテキストに書き起こすことができるウェブアプリケーションです。",
+  "requestFramePermissions": []
+}
